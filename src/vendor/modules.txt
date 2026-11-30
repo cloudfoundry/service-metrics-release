@@ -1,15 +1,15 @@
 # code.cloudfoundry.org/go-envstruct v1.7.0
 ## explicit; go 1.21
 code.cloudfoundry.org/go-envstruct
-# code.cloudfoundry.org/go-metric-registry v0.0.0-20261123101535-33bb3c1dfc57
+# code.cloudfoundry.org/go-metric-registry v0.0.0-20261123163429-a4fa8c0c5940
 ## explicit; go 1.27.3
 code.cloudfoundry.org/go-metric-registry
 code.cloudfoundry.org/go-metric-registry/testhelpers
-# code.cloudfoundry.org/lager/v3 v3.96.0
+# code.cloudfoundry.org/lager/v3 v3.97.0
 ## explicit; go 1.26.0
 code.cloudfoundry.org/lager/v3
 code.cloudfoundry.org/lager/v3/internal/truncate
-# code.cloudfoundry.org/tlsconfig v0.73.0
+# code.cloudfoundry.org/tlsconfig v0.74.0
 ## explicit; go 1.27.3
 code.cloudfoundry.org/tlsconfig
 # github.com/Masterminds/semver/v3 v3.5.0
